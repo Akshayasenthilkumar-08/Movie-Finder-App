@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="movie.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <h1 class="movie"> Movie Explorer</h1>
+        <div class="fr">
+            <div class="overall" id="box">
+                <input type="text" name="search" placeholder="Search For Any movie.." class="input" id="input">
+                <select class="movie-select" id="selection">
+                    <option>All Movies</option>
+                    <option>Action</option>
+                    <option>Comedy</option>
+                    <option>Thriller</option>
+                    <option>Romance</option>
+                </select>
+                <select class="lan-select" id="selection1">
+                    <option>All Languages</option>
+                    <option>Tamil</option>
+                    <option>English</option>
+                    <option>Telugu</option>
+                    <option>Other Languages</option>
+                </select>
+                <button id="sbtn" class="button">
+                    <p>Search</p>
+                </button>
+                <button id="cbtn" class="button" type="button">
+                    <p> Clear</p>
+                </button>
+            </div>
+            <div class="fav" id="folder">
+                <i class="fa-solid fa-folder" id="icon"></i>
+                <div id="innerfolder" style="color: white;"></div>
+                    <h3 style="text-align: center;">Fauvorites</h3>
+            </div>
+        </div>
+        <div class="outer">
+            <div id="show">
+               
+            </div>
+        </div> 
+        <div class="txt">Popular Movies</div>
+        <div id="card-containers">
+<div class="card1" id="card1"></div>
+<div class="card2" id="card2"></div>
+<div class="card3" id="card3"></div>
+        </div>
+    </div>
+    <script src="movie.js"></script>
+</body>
+</html>
